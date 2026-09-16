@@ -14,6 +14,6 @@ APIs & Services: 🔌 RESTful APIs · 📐 API Design & Lifecycle · 🛡️ API
 
 Networking & Protocols: 🌐 HTTP/HTTPS · 📡 Networking Fundamentals (TCP/IP, DNS)
 
-DevOps & Cloud: 🐳 Docker · 🟧 AWS · ☁️ Google Cloud · 🛡️ Cloudflare
+DevOps & Cloud: 🐳 Docker · 🟧 Oracle · ☁️ Google Cloud · 🛡️ Cloudflare
 
 Tools & Platforms: 🔀 Git · 🐙 GitHub · 🐧 Linux/Unix Environments
